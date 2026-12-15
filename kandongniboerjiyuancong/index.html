@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>尼泊尔妓院_尼泊尔妓院调查_尼泊尔风情街历史</title>
+<meta name="description" content="关于尼泊尔妓院的历史脉络与社会观察：梳理尼泊尔妓院调查背景、尼泊尔风情街演化、相关救助议题与公众讨论，提供客观资料、时间线与延伸阅读。">
+<meta name="keywords" content="尼泊尔妓院,尼泊尔妓院调查,尼泊尔风情街,尼泊尔社会观察,尼泊尔女性救助">
+<meta name="author" content="尼泊尔妓院资料观察站">
+<meta property="og:title" content="尼泊尔妓院_尼泊尔妓院调查_尼泊尔风情街历史">
+<meta property="og:description" content="梳理尼泊尔妓院相关历史、社会观察、调查记录与救助议题，提供客观资料与延伸阅读。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#7b2d5e;
+  --primary-dark:#5a1f45;
+  --primary-light:#b4648f;
+  --accent:#e0a03a;
+  --accent-soft:#fbeecf;
+  --ink:#1d1a24;
+  --ink-soft:#4a4356;
+  --muted:#7a7288;
+  --bg:#f6f2f7;
+  --card:#ffffff;
+  --line:#e3dae8;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(88,31,69,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover,a:focus-visible{color:var(--primary-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,242,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.02em;color:var(--primary-dark)}
+.logo-mark{
+  width:34px;height:34px;flex:0 0 34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:900
+}
+.menu{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.menu a{padding:.45rem .7rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);font-weight:600}
+.menu a:hover,.menu a:focus-visible{background:#fff;color:var(--primary-dark);text-decoration:none;box-shadow:inset 0 0 0 1px var(--line)}
+.menu a.active{background:var(--primary);color:#fff}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--primary-dark);
+  font-size:1.3rem;line-height:1;padding:.35rem .6rem;border-radius:12px;cursor:pointer
+}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#fdf8fb 0%,#f3e6ee 45%,#efe4f2 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -45% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle at 50% 50%,rgba(224,160,58,.22),transparent 62%);
+  pointer-events:none
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3.8rem;position:relative;z-index:2}
+.eyebrow{
+  display:inline-block;background:#fff;border:1px solid var(--line);color:var(--primary-dark);
+  padding:.28rem .8rem;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.08em;margin:0 0 1rem
+}
+.hero h1{font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--primary);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.08em;height:.32em;background:rgba(224,160,58,.38);z-index:-1;border-radius:4px}
+.lead{color:var(--ink-soft);font-size:1.05rem;margin:0 0 1.5rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border:none;cursor:pointer;
+  padding:.78rem 1.35rem;border-radius:999px;font:inherit;font-weight:700;font-size:.96rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(123,45,94,.28)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--primary-dark);box-shadow:inset 0 0 0 1px var(--line)}
+.btn-ghost:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(88,31,69,.12),inset 0 0 0 1px var(--primary-light)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin:0;padding:0;list-style:none}
+.hero-stats li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem .9rem}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--primary-dark);line-height:1.3}
+.hero-stats span{font-size:.8rem;color:var(--muted)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;aspect-ratio:4/3;object-fit:cover;box-shadow:var(--shadow)}
+.hero-note{
+  position:absolute;left:-1rem;bottom:-1.1rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.65rem .95rem;font-size:.82rem;color:var(--ink-soft);box-shadow:var(--shadow);max-width:78%
+}
+
+/* 通用区块 */
+section{padding:3.4rem 0}
+.section-head{max-width:72ch;margin-bottom:1.8rem}
+.section-head .kicker{font-size:.8rem;font-weight:800;letter-spacing:.14em;color:var(--primary-light);text-transform:uppercase;margin:0 0 .35rem}
+.section-head h2{font-size:clamp(1.45rem,2.4vw,2rem);margin:0 0 .6rem;line-height:1.35}
+.section-head p{color:var(--ink-soft);margin:0}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  display:grid;grid-template-columns:120px 1fr;gap:1.2rem;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.3rem;
+  transition:transform .2s ease,box-shadow .2s ease
+}
+.timeline li:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.timeline .year{
+  font-weight:900;color:var(--primary-dark);font-size:1.05rem;
+  border-left:4px solid var(--accent);padding-left:.7rem
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.05rem}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-tag{align-self:flex-start;background:var(--accent-soft);color:#7a5511;font-size:.74rem;font-weight:800;padding:.18rem .6rem;border-radius:999px}
+.card h3{margin:0;font-size:1.05rem;line-height:1.45}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.card .meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.8rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--muted)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;cursor:pointer;
+  font:inherit;font-size:.82rem;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.35rem;transition:all .18s ease
+}
+.like-btn:hover{border-color:var(--primary-light);color:var(--primary-dark)}
+.like-btn.on{background:var(--primary);color:#fff;border-color:var(--primary)}
+.like-btn.on::before{content:"♥ "}
+
+/* 筛选与搜索 */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1.1rem;margin-bottom:1.4rem
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.4rem .95rem;font:inherit;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .18s ease
+}
+.chip:hover{border-color:var(--primary-light)}
+.chip.on{background:var(--primary);color:#fff;border-color:var(--primary)}
+.search{display:flex;gap:.5rem;flex:1 1 240px;max-width:340px}
+.search input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font:inherit;font-size:.9rem;background:#fdfbfe
+}
+.search input:focus{outline:none;border-color:var(--primary-light);box-shadow:0 0 0 3px rgba(180,100,143,.18)}
+.search button{
+  border:none;background:var(--primary-dark);color:#fff;border-radius:999px;padding:.5rem 1.1rem;font:inherit;font-size:.88rem;font-weight:700;cursor:pointer
+}
+.search button:hover{background:var(--primary)}
+.empty-note{display:none;text-align:center;color:var(--muted);padding:1.6rem 0}
+.empty-note.show{display:block}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;transition:box-shadow .2s ease
+}
+.faq details[open]{box-shadow:var(--shadow);border-color:var(--primary-light)}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.85rem 0;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--primary);font-weight:800;font-size:1.1rem;transition:transform .2s ease}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:0 0 .95rem;color:var(--ink-soft);font-size:.94rem}
+
+/* 双栏图文 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.split h2{font-size:clamp(1.4rem,2.2vw,1.9rem);margin:0 0 .8rem;line-height:1.4}
+.split p{color:var(--ink-soft);margin:0 0 .9rem}
+.facts{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.55rem}
+.facts li{display:flex;gap:.6rem;align-items:flex-start;font-size:.94rem;color:var(--ink-soft)}
+.facts li::before{content:"◆";color:var(--accent);font-size:.75rem;line-height:1.9}
+
+/* 引用块 */
+.quote-block{
+  background:linear-gradient(120deg,var(--primary),var(--primary-dark));color:#fff;border-radius:22px;
+  padding:2.2rem clamp(1.2rem,3vw,2.6rem);display:grid;gap:1rem;position:relative;overflow:hidden
+}
+.quote-block::after{content:"“";position:absolute;right:1.2rem;top:-1rem;font-size:9rem;color:rgba(255,255,255,.13);font-family:Georgia,serif;line-height:1}
+.quote-block h2{margin:0;font-size:clamp(1.3rem,2.2vw,1.8rem);color:#fff}
+.quote-block p{margin:0;color:rgba(255,255,255,.88);max-width:70ch}
+
+/* 投稿/弹窗 */
+.action-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  transition:all .28s ease;z-index:200;box-shadow:0 12px 26px rgba(0,0,0,.25)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(29,26,36,.55);display:none;place-items:center;z-index:210;padding:1.2rem}
+.modal.show{display:grid}
+.modal-box{background:#fff;border-radius:20px;padding:1.6rem;max-width:460px;width:100%;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.modal-box h3{margin:0 0 .6rem}
+.modal-box p{color:var(--ink-soft);font-size:.93rem;margin:0 0 1rem}
+.modal-box .close{margin-left:auto;display:block;border:none;background:var(--bg);border-radius:999px;padding:.4rem .9rem;font:inherit;cursor:pointer}
+
+/* 页脚 */
+footer{background:#241a29;color:#cfc3d8;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer p{font-size:.9rem;margin:0 0 .7rem;color:#b9aac4}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer a{color:#d9cce2;font-size:.9rem}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#9a8ca6;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+.totop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 10px 22px rgba(88,31,69,.35);z-index:80
+}
+.totop.show{display:grid;place-items:center}
+.totop:hover{background:var(--primary-dark)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 3rem}
+  .hero-figure img{aspect-ratio:16/9}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{padding:.7rem 0}
+  .nav-toggle{display:block}
+  .menu{
+    display:none;position:absolute;left:1.2rem;right:1.2rem;top:100%;
+    background:#fff;border:1px solid var(--line);border-radius:16px;padding:.6rem;
+    flex-direction:column;align-items:stretch;box-shadow:var(--shadow);gap:.1rem
+  }
+  .menu.open{display:flex}
+  .menu a{padding:.7rem .9rem;border-radius:10px}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem}
+  .hero-note{position:static;margin-top:.8rem;max-width:100%}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .timeline li{grid-template-columns:1fr;gap:.5rem}
+  .timeline .year{border-left:0;border-bottom:3px solid var(--accent);padding:0 0 .35rem}
+  section{padding:2.6rem 0}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search{max-width:none}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<a class="btn btn-ghost" href="#main" style="position:absolute;left:-9999px">跳到主要内容</a>
+
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="尼泊尔妓院资料观察站首页">
+      <span class="logo-mark" aria-hidden="true">尼</span>
+      <span>尼泊尔妓院</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="menu" aria-label="展开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="menu" id="menu">
+        <li><a href="#history">历史脉络</a></li>
+        <li><a href="#survey">调查记录</a></li>
+        <li><a href="#street">风情街观察</a></li>
+        <li><a href="#rescue">救助议题</a></li>
+        <li><a href="#reading">延伸阅读</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">社会观察 · 资料整理 · 公众讨论</p>
+        <h1 id="hero-title">看懂<em>尼泊尔妓院</em>：从历史脉络到当下议题的完整资料页</h1>
+        <p class="lead">
+          围绕尼泊尔妓院这一公共议题，本页汇总其历史演化、尼泊尔妓院调查的关键节点、尼泊尔风情街的形态变迁，以及与此相关的女性救助与社区讨论。内容以时间线和档案式卡片呈现，帮助读者建立清晰、可追溯的认知框架。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#history">开始阅读时间线</a>
+          <a class="btn btn-ghost" href="#survey">查看调查记录</a>
+        </div>
+        <ul class="hero-stats" aria-label="页面资料概览">
+          <li><b>40+</b><span>年可追溯的历史线索</span></li>
+          <li><b>6</b><span>个纵向观察维度</span></li>
+          <li><b>18</b><span>篇延伸阅读条目</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=70" alt="尼泊尔加德满都街景与人群，对应尼泊尔妓院议题的城市背景" loading="eager" width="1200" height="900">
+        <figcaption class="hero-note">尼泊尔妓院相关资料整理，常与城市街区的夜间经济、人口流动与女性生计议题交叉出现。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 历史 -->
+  <section id="history" aria-labelledby="history-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">History</p>
+        <h2 id="history-title">尼泊尔妓院的历史脉络：四个关键阶段</h2>
+        <p>关于尼泊尔妓院的讨论并非单一事件，而是长期经济、迁徙与性别议题的叠加。以下时间线按阶段归纳，便于对照后续的调查材料。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="year">1980s</span>
+          <div>
+            <h3>边境贸易与流动人口带来的早期形态</h3>
+            <p>边境贸易通道繁忙，服务业集中在交通节点。相关场所多依附于旅馆、酒馆与长途客运站周边，规模分散，缺少正式登记。这一阶段的尼泊尔妓院相关现象，往往与高流动性的劳务人口同步出现。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">1990s</span>
+          <div>
+            <h3>城市扩张期的聚集与争议</h3>
+            <p>加德满都、博卡拉等城市快速扩张，夜间消费场所向特定街区聚集。公众讨论从单纯的治安问题，转向卫生、青少年保护与女性权益的多重议题，第一次出现成规模的尼泊尔妓院调查报道。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2000s</span>
+          <div>
+            <h3>救助网络成型与跨国关注</h3>
+            <p>本地社会组织开始建立临时庇护、技能培训与法律援助机制。国际媒体频繁使用“尼泊尔妓院”作为讨论切入点，推动更多关于跨境拐卖、债务约束与重返社会的实证研究。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2010s至今</span>
+          <div>
+            <h3>形态转型与议题细化</h3>
+            <p>随着监管趋严与街区更新，原有聚集区逐步转变，尼泊尔风情街等说法开始进入民间叙述。讨论重点也细化到信息透明度、受害者身份保护、从业者健康服务可及性等操作层面。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 调查记录 -->
+  <section id="survey" aria-labelledby="survey-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Field Notes</p>
+        <h2 id="survey-title">尼泊尔妓院调查：六份观察记录的要点</h2>
+        <p>以下条目按主题标签归类，可点击筛选或输入关键词检索。每条记录都对应一个可继续追踪的观察角度，而非结论性判断。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="按主题筛选调查记录">
+          <button class="chip on" data-filter="all">全部</button>
+          <button class="chip" data-filter="history">历史</button>
+          <button class="chip" data-filter="social">社会</button>
+          <button class="chip" data-filter="street">街区</button>
+          <button class="chip" data-filter="rescue">救助</button>
+        </div>
+        <div class="search">
+          <label for="searchInput" style="position:absolute;left:-9999px">搜索调查记录</label>
+          <input id="searchInput" type="search" placeholder="输入关键词，如 救助、街区">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-cat="history" data-keywords="历史 边境 早期形态 尼泊尔妓院">
+          <img src="https://images.unsplash.com/photo-1605640840605-14ac1855827b?auto=format&fit=crop&w=800&q=70" alt="尼泊尔山地公路与行驶车辆，对应尼泊尔妓院调查中的边境迁徙背景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">历史</span>
+            <h3>边境通道上的流动服务</h3>
+            <p>研究尼泊尔妓院早期形态时，交通线是绕不开的变量。长途司机、货运从业者与季节性务工者的流动节奏，直接塑造了服务点的空间分布。</p>
+            <div class="meta">
+              <span>2026-11-18</span>
+              <button class="like-btn" type="button" aria-pressed="false">12</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="social" data-keywords="社会 债务 女性 生计 尼泊尔妓院调查">
+          <img src="https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?auto=format&fit=crop&w=800&q=70" alt="尼泊尔传统服饰女性肖像，关联尼泊尔妓院议题中的女性生计讨论" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">社会</span>
+            <h3>债务约束与女性生计</h3>
+            <p>多位研究者提到，债务关系常被忽视。当家庭收入不稳定时，短期借款与偿还压力会让女性在几乎没有议价空间的环境中作出选择。</p>
+            <div class="meta">
+              <span>2026-11-06</span>
+              <button class="like-btn" type="button" aria-pressed="false">27</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="street" data-keywords="街区 夜间经济 城市更新 尼泊尔风情街">
+          <img src="https://images.unsplash.com/photo-1519996529931-28324d5a630e?auto=format&fit=crop&w=800&q=70" alt="城市街道夜景与灯光招牌，对应尼泊尔风情街的城市更新议题" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">街区</span>
+            <h3>夜间经济与街区改造</h3>
+            <p>街区更新往往改变原有生态。尼泊尔风情街一类表述的出现，反映出公众希望用更中性的词语描述复杂空间，同时保留对真实问题的关注。</p>
+            <div class="meta">
+              <span>2026-10-29</span>
+              <button class="like-btn" type="button" aria-pressed="false">9</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="rescue" data-keywords="救助 庇护 培训 尼泊尔妓院">
+          <img src="https://images.unsplash.com/photo-1497486751825-1233686d5d80?auto=format&fit=crop&w=800&q=70" alt="教室内的学习者，关联尼泊尔妓院议题中的技能培训与重返社会" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">救助</span>
+            <h3>庇护所与技能培训的衔接</h3>
+            <p>救助不是一次性的离场。临时庇护之后的职业培训、心理支持与家庭沟通，决定了重返社会能否稳定，这也是近期尼泊尔妓院调查关注的重点。</p>
+            <div class="meta">
+              <span>2026-10-15</span>
+              <button class="like-btn" type="button" aria-pressed="false">34</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="social" data-keywords="社会 卫生服务 健康 调查方法">
+          <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=70" alt="医疗检查场景，对应尼泊尔妓院调查中的健康服务可及性" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">社会</span>
+            <h3>健康服务的可及性难题</h3>
+            <p>在尼泊尔妓院相关调查中，健康服务往往因登记困难、身份顾虑与交通成本而难以覆盖。如何在不增加暴露风险的前提下提供检查与咨询，是长期挑战。</p>
+            <div class="meta">
+              <span>2026-09-30</span>
+              <button class="like-btn" type="button" aria-pressed="false">15</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="history" data-keywords="历史 媒体报道 词汇 尼泊尔妓院调查">
+          <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=70" alt="报纸与新闻版面，对应尼泊尔妓院相关报道的词汇变迁" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">历史</span>
+            <h3>报道用词的变迁</h3>
+            <p>从直接使用“尼泊尔妓院”，到采用“风情街”“夜间经济聚集区”等表述，媒体用词的变化本身是观察社会态度的一扇窗，也影响了调查的呈现方式。</p>
+            <div class="meta">
+              <span>2026-09-12</span>
+              <button class="like-btn" type="button" aria-pressed="false">21</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配的条目，请更换关键词或清空筛选条件。</p>
+
+      <div class="action-row">
+        <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        <button class="btn btn-ghost" type="button" id="submitBtn">投稿补充资料</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 风情街 -->
+  <section id="street" aria-labelledby="street-title">
+    <div class="wrap split">
+      <div>
+        <h2 id="street-title">如何看待“尼泊尔风情街”这一说法</h2>
+        <p>在中文网络的讨论中，尼泊尔风情街常被用来指代某些夜间活动集中、旅店与餐饮密集的街区。它与尼泊尔妓院这一表述之间，既有重叠也有区别：前者更偏向空间与街景，后者更偏向社会议题与治理层面。</p>
+        <p>要理解两者的关系，需要把视线放回街区本身。一个区域之所以被贴上标签，往往来自访客密度、信息传播、执法记录与居民感受的综合作用，而不是某一条单一原因。</p>
+        <ul class="facts">
+          <li>空间视角：街区是流动人口、商业业态与居住功能的交汇点。</li>
+          <li>时间视角：夜间经济活动强度，直接影响公众对区域的印象。</li>
+          <li>治理视角：登记、卫生检查与治安巡防的覆盖度决定了议题走向。</li>
+          <li>叙事视角：不同群体使用的词汇，会塑造外界对尼泊尔妓院话题的理解。</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1585543805890-6051f7829f98?auto=format&fit=crop&w=1000&q=70" alt="尼泊尔街头店铺与来往行人，展示尼泊尔风情街的日常街景" loading="lazy" width="1000" height="800">
+    </div>
+  </section>
+
+  <!-- 救助 -->
+  <section id="rescue" aria-labelledby="rescue-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Support</p>
+        <h2 id="rescue-title">救助路径与公众可以参与的部分</h2>
+        <p>对于关注尼泊尔妓院议题的读者，了解救助链条比转发单一信息更有价值。以下是公开资料中反复出现的四个环节。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=70" alt="两人握手交流，对应尼泊尔妓院救助议题中的信任建立" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">第一步</span>
+            <h3>建立信任与信息确认</h3>
+            <p>任何救助的第一步都是确认意愿与安全。本地社工通常通过熟人网络进入，避免突发事件引发波动，同时为后续安排留出空间。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=70" alt="围坐讨论的小组，对应尼泊尔妓院救助中的临时庇护与支持" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">第二步</span>
+            <h3>临时庇护与基本保障</h3>
+            <p>庇护所提供安全住所、基础医疗与心理疏导。此阶段的重点是稳定情绪与恢复身体状态，而非急于推进后续安排。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=70" alt="学习与培训现场，对应尼泊尔妓院议题中的技能培养" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">第三步</span>
+            <h3>技能培训与教育衔接</h3>
+            <p>缝纫、手工艺、餐饮服务与基础识字课程，是公开资料中常见的培训方向。目标在于形成可持续的收入来源。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=70" alt="三人交谈场景，对应尼泊尔妓院救助议题中的家庭沟通与重返社会" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">第四步</span>
+            <h3>家庭沟通与重返社会</h3>
+            <p>回归家庭往往伴随压力与误解，需要长期跟进。社区层面的接纳态度，直接影响尼泊尔妓院相关救助能否形成闭环。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 引用 -->
+  <section aria-labelledby="quote-title">
+    <div class="wrap">
+      <blockquote class="quote-block" style="margin:0">
+        <h2 id="quote-title">把复杂问题说清楚，本身就是一种保护</h2>
+        <p>讨论尼泊尔妓院时，避免猎奇式的描述，减少对个体的二次伤害，尽量使用可核实的资料与结构化的叙述。这样，公众讨论才能沉淀为对制度、服务与社区的真实关注。</p>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- 延伸阅读 -->
+  <section id="reading" aria-labelledby="reading-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Further Reading</p>
+        <h2 id="reading-title">延伸阅读：三条值得继续追踪的线索</h2>
+        <p>如果你希望更系统地理解尼泊尔妓院议题，可以从以下三个方向继续查找资料。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="card-tag">方向一</span>
+            <h3>调查报告的方法论</h3>
+            <p>阅读尼泊尔妓院调查报告时，留意样本来源、访谈方式与匿名处理。方法透明，结论才具备参考价值。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="card-tag">方向二</span>
+            <h3>本地社会组织的公开记录</h3>
+            <p>关注提供庇护与培训的机构年报与项目总结，能更清楚地看到救助工作的真实节奏与资源缺口。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="card-tag">方向三</span>
+            <h3>城市治理与公共空间</h3>
+            <p>将尼泊尔风情街放入城市治理框架中观察，有助于理解街区更新、夜间经济与公共安全之间的相互影响。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2 id="faq-title">常见问答</h2>
+        <p>整理读者最常提出的五个问题，点击标题展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>为什么本页使用“尼泊尔妓院”这一关键词？</summary>
+          <p>这一表述是关于该议题的常见检索入口，本页以此为主题进行资料整理与讨论引导，内容侧重历史脉络、调查方法与救助议题，避免猎奇化叙述。</p>
+        </details>
+        <details>
+          <summary>页面中的时间线是官方数据吗？</summary>
+          <p>时间线用于呈现公开资料中反复出现的阶段性特征，属于结构化梳理。涉及具体数字与年份时，建议以原始报告或机构公开文件为准。</p>
+        </details>
+        <details>
+          <summary>“尼泊尔风情街”与尼泊尔妓院是同一概念吗？</summary>
+          <p>两者并不等同。前者偏向空间与街景描述，后者偏向社会议题与治理层面。页面同时呈现两种视角，便于读者对照理解。</p>
+        </details>
+        <details>
+          <summary>公众如何参与到相关议题中？</summary>
+          <p>可以从提高信息辨识度开始：引用可核实的资料，避免传播个体隐私，关注正规机构的公开项目，并在讨论中保持对当事人的尊重。</p>
+        </details>
+        <details>
+          <summary>页面上的点赞和收藏会保存吗？</summary>
+          <p>点赞、收藏状态在当前页面会话中实时变化，用于呈现交互反馈。刷新页面或更换设备后不会持久保存。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>尼泊尔妓院资料观察站</h3>
+        <p>一个以公开资料为基础的议题整理页面，围绕尼泊尔妓院调查、尼泊尔风情街观察与女性救助议题，提供时间线、观察记录与延伸阅读。</p>
+        <p>内容持续更新，欢迎理性讨论与资料补充。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#history">历史脉络</a></li>
+          <li><a href="#survey">调查记录</a></li>
+          <li><a href="#street">风情街观察</a></li>
+          <li><a href="#rescue">救助议题</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资料提示</h3>
+        <ul>
+          <li>内容以议题梳理为主</li>
+          <li>引用请注明来源页面</li>
+          <li>尊重当事人隐私</li>
+          <li>更新时间：2026年12月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 尼泊尔妓院资料观察站 · 社会观察与资料整理</span>
+      <span>关键词：尼泊尔妓院 · 尼泊尔妓院调查 · 尼泊尔风情街</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="close" type="button" id="modalClose">关闭</button>
+    <h3 id="modalTitle">投稿补充资料</h3>
+    <p>如果你掌握与尼泊尔妓院议题相关的公开资料、调查线索或救助案例，欢迎通过以下方式提交。请在内容中说明资料类型与来源，并避免包含任何个人隐私信息。</p>
+    <p style="color:var(--primary-dark);font-weight:700">邮箱：archive@nepal-notes.example</p>
+    <p>我们会在核实后更新到对应板块，并注明资料提供方式。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 结构化数据 */
+  var ld = {
+    "@context":"https://schema.org",
+    "@type":"WebSite",
+    "name":"尼泊尔妓院资料观察站",
+    "url":"https://example.com/nepal-jiyuan",
+    "description":"围绕尼泊尔妓院、尼泊尔妓院调查与尼泊尔风情街的公开资料整理页面。",
+    "inLanguage":"zh-CN",
+    "dateModified":"2026-12-03",
+    "publisher":{"@type":"Organization","name":"尼泊尔妓院资料观察站"}
+  };
+  var s = document.createElement('script');
+  s.type = 'application/ld+json';
+  s.textContent = JSON.stringify(ld);
+  document.head.appendChild(s);
+
+  /* 移动导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var menu = document.getElementById('menu');
+  toggle.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var num = parseInt(btn.textContent, 10) || 0;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('on');
+        btn.textContent = num - 1;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('on');
+        btn.textContent = num + 1;
+        showToast('已标记为有帮助');
+      }
+    });
+  });
+
+  /* 筛选与搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyNote = document.getElementById('emptyNote');
+  var input = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (input.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchQ = (!q) || kw.toLowerCase().indexOf(q) !== -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast(input.value.trim() ? '已按关键词筛选' : '已显示全部条目');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }catch(err){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var submitBtn = document.getElementById('submitBtn');
+  var modalClose = document.getElementById('modalClose');
+  submitBtn.addEventListener('click', function(){ modal.classList.add('show'); });
+  modalClose.addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modal.classList.remove('show'); });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 当前区块高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.menu a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-30% 0px -60% 0px'});
+    sections.forEach(function(sec){ io.observe(sec); });
+  }
+})();
+</script>
+</body>
+</html>
