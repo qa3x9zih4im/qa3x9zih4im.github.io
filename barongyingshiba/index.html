@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>八戎影视_影视制作与影视出品_八戎影视作品与影视资讯</title>
+<meta name="description" content="八戎影视专注影视制作、影视出品与视听内容创作，提供八戎影视作品解析、拍摄服务与影视资讯，打造品质影像。">
+<meta name="keywords" content="八戎影视,影视制作,影视出品,影视作品,影视资讯">
+<meta name="author" content="八戎影视">
+<meta property="og:title" content="八戎影视_影视制作与影视出品">
+<meta property="og:description" content="八戎影视专注影视制作、影视出品与视听内容创作，提供作品解析、拍摄服务与影视资讯。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#141821;
+  --ink-2:#2b3342;
+  --muted:#66707f;
+  --line:#e2e6ee;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --brand:#1f4fd8;
+  --brand-2:#0a2a6b;
+  --accent:#e8a13a;
+  --accent-2:#f6d38a;
+  --ok:#1c8a5c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(16,26,50,.10);
+  --shadow-sm:0 4px 14px rgba(16,26,50,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.62vw + 13.4px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;min-height:68px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;letter-spacing:.06em;color:var(--brand-2)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:700;letter-spacing:0;
+}
+.logo span.dot{color:var(--accent)}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.42rem .7rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .22s,color .22s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eef3ff;color:var(--brand)}
+.nav-toggle{
+  display:none;margin-left:auto;width:42px;height:42px;border:1px solid var(--line);
+  border-radius:12px;background:#fff;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--ink-2);position:relative;transition:.25s}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink-2);transition:.25s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#0a1a3f 0%,var(--brand-2) 42%,#1f4fd8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(700px 320px at 82% 18%,rgba(232,161,58,.30),transparent 65%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;
+  gap:2.4rem;align-items:center;padding:clamp(2.6rem,6vw,4.6rem) 0;
+}
+.hero h1{font-size:clamp(1.9rem,3.6vw,3rem);margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p{color:#d7e1fb;max-width:36rem}
+.hero-tag{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  padding:.3rem .8rem;border:1px solid rgba(255,255,255,.35);border-radius:999px;margin-bottom:1.1rem;color:#e9f0ff;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#20180a}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 10px 24px rgba(232,161,58,.42)}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.hero-media{border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(3,10,30,.45);transform:rotate(.6deg)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover}
+
+/* ---------- stats ---------- */
+.stats{margin-top:-2.4rem;position:relative;z-index:3}
+.stats-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background-color:#e2e6ee;
+}
+.stat{background:#fff;padding:1.35rem 1.1rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.4rem,2.4vw,1.95rem);color:var(--brand-2)}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.8rem,5.5vw,4.6rem) 0}
+.section-head{max-width:56rem;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.18em;color:var(--brand);
+  background:#e9f0ff;padding:.24rem .7rem;border-radius:6px;margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.45rem,2.4vw,2.05rem);color:var(--ink)}
+.section-head p{color:var(--muted);margin-bottom:0}
+.card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow-sm)}
+
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-figure img{aspect-ratio:16/11;object-fit:cover}
+.facts{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.6rem}
+.facts li{display:flex;gap:.6rem;align-items:flex-start;color:var(--ink-2)}
+.facts li::before{content:"";flex:0 0 auto;width:8px;height:8px;margin-top:.6em;border-radius:50%;background:var(--accent)}
+
+/* ---------- services ---------- */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.svc{
+  background:#fff;border-radius:var(--radius);padding:1.5rem 1.35rem;border:1px solid var(--line);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.svc:hover,.svc:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c7d6fb}
+.svc .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(140deg,#e9f0ff,#d5e2ff);color:var(--brand-2);font-weight:800;margin-bottom:.9rem;
+}
+.svc h3{font-size:1.1rem}
+.svc p{color:var(--muted);font-size:.94rem;margin-bottom:0}
+
+/* ---------- works filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:#b7c8f5;color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand-2);border-color:var(--brand-2);color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem}
+.search-box input{border:0;outline:0;background:transparent;font-size:.9rem;width:clamp(120px,20vw,220px)}
+.search-box input:focus{outline:2px solid #c7d6fb;border-radius:999px}
+.filter-note{font-size:.85rem;color:var(--muted);margin:0 0 1.2rem}
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.work{
+  background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.work:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.work-img{position:relative;overflow:hidden}
+.work-img img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.work:hover .work-img img{transform:scale(1.05)}
+.work-badge{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(10,26,63,.78);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:6px;letter-spacing:.04em;
+}
+.work-body{padding:1.15rem 1.2rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.work-body h3{font-size:1.06rem;margin-bottom:.35em}
+.work-body p{color:var(--muted);font-size:.9rem;flex:1}
+.work-meta{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--muted);margin-bottom:.7rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.9rem}
+.tag{font-size:.76rem;background:#eef3ff;color:var(--brand-2);padding:.16rem .55rem;border-radius:6px}
+.work-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.36rem .8rem;font-size:.82rem;
+  color:var(--ink-2);display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;
+}
+.act:hover{border-color:#b7c8f5;color:var(--brand)}
+.act.liked{background:#fff2f4;border-color:#f6c4cc;color:#c92a4a}
+.act.saved{background:#eef7f1;border-color:#bde3cd;color:var(--ok)}
+.share-btn{margin-left:auto}
+.hidden{display:none !important}
+
+/* ---------- timeline ---------- */
+.timeline{position:relative;padding-left:1.6rem;margin-top:1rem}
+.timeline::before{content:"";position:absolute;left:6px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(#c7d6fb,#e9edf7)}
+.tl-item{position:relative;padding:0 0 1.6rem 1.2rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.55rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.tl-item time{font-size:.82rem;color:var(--brand);font-weight:700;letter-spacing:.04em}
+.tl-item h3{font-size:1.02rem;margin:.2em 0 .3em}
+.tl-item p{color:var(--muted);font-size:.92rem;margin-bottom:0}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.8rem;max-width:860px}
+details.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;transition:border-color .2s,box-shadow .2s}
+details.faq-item[open]{border-color:#c7d6fb;box-shadow:var(--shadow-sm)}
+details.faq-item summary{
+  cursor:pointer;list-style:none;padding:.85rem 0;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq-item summary::-webkit-details-marker{display:none}
+details.faq-item summary::after{content:"＋";color:var(--brand);font-weight:700;transition:transform .2s}
+details.faq-item[open] summary::after{content:"－"}
+details.faq-item p{color:var(--muted);font-size:.93rem;margin:0 0 .9rem}
+
+/* ---------- news ---------- */
+.news-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.3rem}
+.news{background:#fff;border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s}
+.news:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.news time{font-size:.8rem;color:var(--accent);font-weight:700}
+.news h3{font-size:1.02rem;margin:.35em 0 .4em}
+.news p{font-size:.9rem;color:var(--muted);margin-bottom:.8rem}
+.news-more{font-size:.86rem;color:var(--brand);font-weight:600;background:none;border:0;padding:0}
+.news-more:hover{text-decoration:underline}
+
+/* ---------- contact ---------- */
+.contact{background:linear-gradient(120deg,#0a1a3f,var(--brand-2));color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem)}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.contact h2{font-size:clamp(1.4rem,2.2vw,1.9rem);color:#fff}
+.contact p{color:#cdd9f6}
+.contact-info{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.55rem;font-size:.93rem;color:#e4ecff}
+.contact-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+
+/* ---------- footer ---------- */
+.site-footer{background:#101828;color:#aab4c6;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.83rem;
+}
+
+/* ---------- toast / modal / top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#101828;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);transition:.3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(9,14,28,.55);display:grid;place-items:center;padding:1rem;z-index:130;
+  opacity:0;visibility:hidden;transition:.25s;
+}
+.modal.open{opacity:1;visibility:visible}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem 1.5rem;box-shadow:var(--shadow);
+  transform:translateY(14px);transition:.25s;
+}
+.modal.open .modal-box{transform:translateY(0)}
+.modal-box h3{font-size:1.15rem}
+.modal-box p{color:var(--muted);font-size:.93rem}
+.modal-close{
+  border:0;background:#eef3ff;color:var(--brand-2);border-radius:999px;padding:.5rem 1.1rem;font-weight:600;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:14px;border:0;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:0 10px 24px rgba(31,79,216,.4);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;z-index:100;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-media{transform:none}
+  .svc-grid,.works,.news-grid{grid-template-columns:repeat(2,1fr)}
+  .news-grid > :first-child{grid-column:span 2}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;left:0;right:0;top:68px;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;margin-left:0;
+  }
+  .nav.open{max-height:340px;box-shadow:var(--shadow-sm)}
+  .nav ul{flex-direction:column;gap:0;padding:.5rem 4vw 1rem}
+  .nav a{padding:.7rem .6rem;border-radius:10px}
+  .svc-grid,.works,.news-grid{grid-template-columns:1fr}
+  .news-grid > :first-child{grid-column:auto}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{margin-top:-1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"八戎影视",
+  "alternateName":"八戎影视有限公司",
+  "url":"https://www.barongyingshi.com/",
+  "description":"八戎影视专注影视制作、影视出品与视听内容创作，提供影视作品解析、拍摄服务与影视资讯。",
+  "foundingDate":"2012",
+  "address":{"@type":"PostalAddress","addressCountry":"CN","addressLocality":"上海"},
+  "sameAs":["https://weibo.com/barongyingshi","https://www.douyin.com/user/barongyingshi"],
+  "contactPoint":{"@type":"ContactPoint","contactType":"商务合作","telephone":"+86-21-5555-8800","availableLanguage":"zh-CN"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"八戎影视官网",
+  "url":"https://www.barongyingshi.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.barongyingshi.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="八戎影视首页">
+      <span class="logo-mark">八戎</span>八戎影视<span class="dot">.</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航菜单">
+      <span></span>
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于八戎</a></li>
+        <li><a href="#services">制作服务</a></li>
+        <li><a href="#works">影视作品</a></li>
+        <li><a href="#process">创作流程</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-tag">Film &amp; TV Studio · Since 2012</span>
+        <h1 id="heroTitle">八戎影视：把每一个故事<em>拍成光</em></h1>
+        <p>八戎影视是一家扎根上海的影视制作与影视出品机构，长期服务于品牌影像、纪录短片、网络剧集与院线合作项目。十二年间，团队以稳定的制作体系、可核验的交付标准与克制的叙事表达，完成了从策划、编剧、拍摄到后期合成的全链路作业。</p>
+        <div class="hero-actions">
+          <a href="#works" class="btn btn-primary">查看代表作品</a>
+          <a href="#contact" class="btn btn-ghost">预约影视合作</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=70" alt="八戎影视摄影棚内正在架设灯光的拍摄现场" loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap stats" aria-label="八戎影视团队数据">
+    <div class="stats-grid">
+      <div class="stat"><b>12 年</b><span>影视制作经验</span></div>
+      <div class="stat"><b>180+</b><span>完成项目数量</span></div>
+      <div class="stat"><b>46 部</b><span>影视出品与联合出品</span></div>
+      <div class="stat"><b>9 项</b><span>短片与广告类奖项</span></div>
+    </div>
+  </div>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">ABOUT BARONG FILM</span>
+        <h2 id="aboutTitle">关于八戎影视</h2>
+        <p>从一支十几人的拍摄小队，到今天覆盖前期策划、现场制作与后期视效的完整团队，八戎影视始终坚持一件事：让影像服务于真实表达，而不是喧宾夺主的技术展示。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>八戎影视成立于 2012 年，办公与后期基地位于上海，常驻摄影师、灯光师、剪辑师与调色师合计 28 人，另与全国 60 余位自由创作者保持长期合作。团队结构决定了八戎影视既能承接周期紧、强度高的商业影像制作，也能投入数月打磨一部纪录短片或剧集先导片。</p>
+          <p>在影视出品方向上，八戎影视偏向中小体量的现实题材与类型探索：一方面与平台联合出品网络剧集，另一方面以独立制片身份推出短片集与纪录长片。团队相信，好的出品不只是资金投向，更是对创作节奏、审核尺度与观众预期的判断力。</p>
+          <ul class="facts">
+            <li>上海常驻制作基地，具备前期策划分镜、同期录音到调色混音的自有流程</li>
+            <li>影视出品项目制管理，剧本、拍摄与后期节点全程留档可追溯</li>
+            <li>重视拍摄安全与剧组权益，按行业标准配置保险与工时管理</li>
+            <li>长期跟踪影视技术趋势，提供 4K、HDR 与虚拟拍摄的可选方案</li>
+          </ul>
+        </div>
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=1000&q=70" alt="八戎影视后期制作室内剪辑师正在查看监视器画面" loading="lazy" width="1000" height="688">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">SERVICES</span>
+        <h2 id="servicesTitle">八戎影视制作服务</h2>
+        <p>围绕一支片子从想法到播出的完整路径，八戎影视把服务拆成六个可独立交付、也可整体打包的模块，方便品牌方与制片方按项目实际预算组合。</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc">
+          <div class="ico">01</div>
+          <h3>影视出品与联合出品</h3>
+          <p>八戎影视参与剧本评估、项目立项、资金测算与发行沟通，为中长片及网络剧集提供出品与联合出品的完整支持，帮助优质故事跨过从文本到成片的关键门槛。</p>
+        </article>
+        <article class="svc">
+          <div class="ico">02</div>
+          <h3>品牌短片与广告制作</h3>
+          <p>从创意提案、分镜脚本到现场拍摄与后期包装，覆盖企业宣传片、产品片与品牌纪录短片，交付周期与成片规格在立项阶段即行确认。</p>
+        </article>
+        <article class="svc">
+          <div class="ico">03</div>
+          <h3>剧集与网络短剧</h3>
+          <p>提供剧本打磨、演员筛选、场景统筹与分集剪辑，擅长单集 3 至 8 分钟的竖屏短剧节奏，也承接网络剧集的先行集与概念样片。</p>
+        </article>
+        <article class="svc">
+          <div class="ico">04</div>
+          <h3>纪录片与人物专题</h3>
+          <p>以观察式拍摄与克制的访谈结构讲述人物故事，八戎影视的纪录团队在文化、制造与公益领域积累了较成熟的拍摄方法。</p>
+        </article>
+        <article class="svc">
+          <div class="ico">05</div>
+          <h3>后期制作与调色合成</h3>
+          <p>提供剪辑、动效、视效合成、调色、混音与字幕本地化服务，支持 HDR 母版输出与多平台版本适配，减少反复转制的沟通成本。</p>
+        </article>
+        <article class="svc">
+          <div class="ico">06</div>
+          <h3>影视项目制作管理</h3>
+          <p>为媒体机构与地方文投提供第三方制片管理，从拍摄许可、场地协调到结算审核逐项把关，让项目在预算内如期落地。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">WORKS</span>
+        <h2 id="worksTitle">八戎影视代表作品</h2>
+        <p>以下为八戎影视近年完成的代表作，可按类型筛选，也可用关键词在片名与简介中检索。点击卡片上的按钮可记录喜欢与收藏状态。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部作品</button>
+        <button class="chip" data-filter="剧集" aria-pressed="false">剧集</button>
+        <button class="chip" data-filter="纪录" aria-pressed="false">纪录</button>
+        <button class="chip" data-filter="品牌" aria-pressed="false">品牌影像</button>
+        <button class="chip" data-filter="短片" aria-pressed="false">短片</button>
+        <div class="search-box">
+          <label class="sr-only" for="workSearch">搜索作品</label>
+          <input id="workSearch" type="search" placeholder="搜索片名或关键词…" autocomplete="off">
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" role="status">当前显示全部 6 部作品。</p>
+
+      <div class="works" id="workList">
+
+        <article class="work" data-cat="剧集" data-text="长街灯火 现实题材 网络剧集 联合出品 八戎影视">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="网络剧集长街灯火中夜晚街道的拍摄画面" loading="lazy" width="800" height="500">
+            <span class="work-badge">网络剧集</span>
+          </div>
+          <div class="work-body">
+            <div class="work-meta"><span>2024</span><span>·</span><span>联合出品</span></div>
+            <h3>长街灯火</h3>
+            <p>以一条老城商业街的十年变迁为背景，讲述小商户与街坊之间的日常选择。八戎影视承担分集剧本顾问与现场制作，成片在平台上线后进入年度现实题材推荐榜。</p>
+            <div class="tags"><span class="tag">现实题材</span><span class="tag">12集</span></div>
+            <div class="work-actions">
+              <button class="act like-btn" data-count="86">♥ <span class="n">86</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+              <button class="act share-btn" data-title="长街灯火">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="纪录" data-text="海雾之下 纪录长片 渔民 渔业 八戎影视">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1498623116890-37e912163d5d?auto=format&fit=crop&w=800&q=70" alt="纪录长片海雾之下中海边渔船清晨出海的场景" loading="lazy" width="800" height="500">
+            <span class="work-badge">纪录长片</span>
+          </div>
+          <div class="work-body">
+            <div class="work-meta"><span>2023</span><span>·</span><span>独立制片</span></div>
+            <h3>海雾之下</h3>
+            <p>三年跟拍一组近海渔民家庭，记录休渔期与出海季之间反复摆动的生活。八戎影视纪录片组使用双机位同期录音，累计素材超过 400 小时，最终剪成 78 分钟版本。</p>
+            <div class="tags"><span class="tag">观察式</span><span class="tag">78分钟</span></div>
+            <div class="work-actions">
+              <button class="act like-btn" data-count="142">♥ <span class="n">142</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+              <button class="act share-btn" data-title="海雾之下">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="品牌" data-text="匠造一刻 品牌纪录片 制造业 工厂 八戎影视">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=800&q=70" alt="品牌纪录片匠造一刻在机械加工车间拍摄的人物手部特写" loading="lazy" width="800" height="500">
+            <span class="work-badge">品牌影像</span>
+          </div>
+          <div class="work-body">
+            <div class="work-meta"><span>2024</span><span>·</span><span>商业制作</span></div>
+            <h3>匠造一刻</h3>
+            <p>为一家精密制造企业打造的品牌纪录短片，把镜头对准三位一线技师的手、眼神与工作台。八戎影视以轻量班底进场拍摄，降低了车间停工带来的生产影响。</p>
+            <div class="tags"><span class="tag">工业影像</span><span class="tag">6分钟</span></div>
+            <div class="work-actions">
+              <button class="act like-btn" data-count="61">♥ <span class="n">61</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+              <button class="act share-btn" data-title="匠造一刻">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="短片" data-text="第七次约会 剧情短片 都市 青年 八戎影视">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="剧情短片第七次约会中咖啡馆两人的对话画面" loading="lazy" width="800" height="500">
+            <span class="work-badge">剧情短片</span>
+          </div>
+          <div class="work-body">
+            <div class="work-meta"><span>2022</span><span>·</span><span>独立制片</span></div>
+            <h3>第七次约会</h3>
+            <p>一部 18 分钟的都市剧情短片，全部场景集中在同一家咖啡馆的两个时段。八戎影视用一天半完成拍摄，靠调度与光线变化支撑叙事，入选多个青年影展的短片单元。</p>
+            <div class="tags"><span class="tag">都市</span><span class="tag">18分钟</span></div>
+            <div class="work-actions">
+              <button class="act like-btn" data-count="97">♥ <span class="n">97</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+              <button class="act share-btn" data-title="第七次约会">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="品牌" data-text="一杯的时间 咖啡 广告片 生活方式 八戎影视">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=800&q=70" alt="咖啡品牌广告片一杯的时间中手冲咖啡的慢镜镜头" loading="lazy" width="800" height="500">
+            <span class="work-badge">广告片</span>
+          </div>
+          <div class="work-body">
+            <div class="work-meta"><span>2025</span><span>·</span><span>商业制作</span></div>
+            <h3>一杯的时间</h3>
+            <p>为精品咖啡烘焙品牌制作的系列广告，用高速摄影捕捉研磨、注水与萃取的过程，搭配八戎影视自制的声音设计，形成可延展到门店大屏的视觉语言。</p>
+            <div class="tags"><span class="tag">高速摄影</span><span class="tag">系列</span></div>
+            <div class="work-actions">
+              <button class="act like-btn" data-count="73">♥ <span class="n">73</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+              <button class="act share-btn" data-title="一杯的时间">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="剧集" data-text="山谷信号 短剧 竖屏 悬疑 八戎影视">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="竖屏短剧山谷信号在山地取景时搭设的摄影机位" loading="lazy" width="800" height="500">
+            <span class="work-badge">竖屏短剧</span>
+          </div>
+          <div class="work-body">
+            <div class="work-meta"><span>2025</span><span>·</span><span>联合出品</span></div>
+            <h3>山谷信号</h3>
+            <p>20 集竖屏悬疑短剧，讲述一名信号维修员在山谷小镇遇到的三件怪事。八戎影视负责圆镜头组拍摄与剪辑节奏设计，单集时长控制在 3 分钟内。</p>
+            <div class="tags"><span class="tag">悬疑</span><span class="tag">竖屏</span></div>
+            <div class="work-actions">
+              <button class="act like-btn" data-count="118">♥ <span class="n">118</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+              <button class="act share-btn" data-title="山谷信号">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="filter-note" id="emptyNote" hidden>没有找到匹配的八戎影视作品，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">WORKFLOW</span>
+        <h2 id="processTitle">八戎影视的创作流程</h2>
+        <p>一个影视项目最怕的是节点失控。八戎影视把制作过程拆成五个明确阶段，每个阶段都有可验收的产出物，客户随时知道项目走到了哪里。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time>第一阶段</time>
+          <h3>需求梳理与创意提案</h3>
+          <p>与出品方或品牌方共同确认传播目标、受众、时长与投放渠道，随后提交创意方向与参考片单。八戎影视会在提案阶段就给出预算区间与拍摄天数建议，避免后期反复调整。</p>
+        </div>
+        <div class="tl-item">
+          <time>第二阶段</time>
+          <h3>剧本、分镜与拍摄方案</h3>
+          <p>确定文学剧本或解说词后进入分镜绘制，同步完成选角、勘景、器材清单与通告单。涉及特殊拍摄的场景会提前做技术测试，确认现场的可行性。</p>
+        </div>
+        <div class="tl-item">
+          <time>第三阶段</time>
+          <h3>现场拍摄与同期录音</h3>
+          <p>拍摄期间由制片主任统一调度，摄影、灯光、美术与录音各线并行。每日收工后进行素材备份与看片，问题当天记录、当天解决。</p>
+        </div>
+        <div class="tl-item">
+          <time>第四阶段</time>
+          <h3>剪辑、调色与声音制作</h3>
+          <p>粗剪、精剪、调色、动效与混音依次推进，每个环节都输出可预览版本。八戎影视的后期团队支持客户远程审片，批注直接落在时间码上。</p>
+        </div>
+        <div class="tl-item">
+          <time>第五阶段</time>
+          <h3>交付与多版本适配</h3>
+          <p>按平台要求输出母版与切条版本，附赠字幕文件与授权说明。项目结束后，八戎影视会归档工程文件，方便后续二次剪辑与素材复用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">INSIGHTS</span>
+        <h2 id="newsTitle">八戎影视资讯与观察</h2>
+        <p>关于影视制作的行业观察、技术笔记与项目手记，均由八戎影视一线团队撰写，记录真实的制作判断。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <time>2026 年 11 月 26 日</time>
+          <h3>八戎影视完成虚拟拍摄棚升级，短片与广告可试水实时合成</h3>
+          <p>八戎影视于本月完成虚拟拍摄棚的灯光与追踪系统升级，可支持 LED 屏实时合成。团队表示，优先在汽车与家居类广告中试用，以降低外景拍摄带来的天气与场地风险。对于中小预算项目，虚拟拍摄仍将以“局部场景替代”的方式介入，而非整片棚拍。</p>
+          <button class="news-more" data-news="虚拟拍摄棚升级">阅读全文</button>
+        </article>
+        <article class="news">
+          <time>2026 年 10 月 14 日</time>
+          <h3>竖屏短剧的剪辑节奏：八戎影视的 3 分钟方法论</h3>
+          <p>在竖屏短剧中，前 8 秒决定完播率。八戎影视剪辑组总结了三条经验：开场直接进入动作、每 20 秒设置一个信息反转、结尾留悬念而非总结。这些经验来自《山谷信号》二十集的反复调整。</p>
+          <button class="news-more" data-news="竖屏短剧剪辑节奏">阅读全文</button>
+        </article>
+        <article class="news">
+          <time>2026 年 9 月 8 日</time>
+          <h3>纪录片拍摄中的伦理边界：八戎影视的一次现场复盘</h3>
+          <p>在《海雾之下》的跟拍过程中，团队曾因是否拍摄一段家庭争执而暂停。八戎影视最终选择关机并征求当事人意见。这条判断后来被写入团队的拍摄规范，作为纪录片项目的必读条款。</p>
+          <button class="news-more" data-news="纪录片拍摄伦理">阅读全文</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">与八戎影视合作的常见问题</h2>
+        <p>如果你正在评估影视制作或出品合作，下面这些问题覆盖了大多数决策节点，点击即可展开。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>八戎影视承接哪些类型的项目？</summary>
+          <p>八戎影视的项目范围包括品牌短片与广告、网络剧集与竖屏短剧、纪录片与人物专题、剧情短片，以及与平台联合出品的影视项目。团队也会承接纯后期制作与第三方制片管理。建议在沟通初期说明片长、预算区间与期望上线时间，以便快速判断可行性。</p>
+        </details>
+        <details class="faq-item">
+          <summary>从签约到成片交付一般需要多久？</summary>
+          <p>以 3 分钟品牌短片为例，标准周期为 6 至 8 周，其中策划与分镜 2 周、拍摄 2 至 3 天、后期 3 周。纪录长片与剧集项目周期更长，需按分集或分段交付。八戎影视会在合同附件中列明关键节点，便于双方对齐进度。</p>
+        </details>
+        <details class="faq-item">
+          <summary>八戎影视如何参与影视出品？</summary>
+          <p>出品合作通常从剧本评估开始。八戎影视会从故事可拍性、预算规模、平台适配度三个角度给出评估意见，再决定是否以出品方或联合出品方身份参与，并对应协商投资比例、署名方式与收益分配。团队不参与剧本本身之外的创作干预。</p>
+        </details>
+        <details class="faq-item">
+          <summary>拍摄素材与成片的版权归属怎么约定？</summary>
+          <p>商业项目的成片版权通常归委托方所有，八戎影视保留在作品集与官网展示的有限使用权，具体范围在合同中明确。涉及演员肖像、音乐授权与场地拍摄许可的文件会随成片一并交付，减少后续使用的法律风险。</p>
+        </details>
+        <details class="faq-item">
+          <summary>预算有限时，八戎影视会如何调整方案？</summary>
+          <p>常见做法是收缩拍摄天数、精简场景数量、以固定机位组合替代复杂运动镜头，或把部分后期合成改为现场实拍。八戎影视会提供两到三个档位的方案对比，说明每一档在成片质感上的差异，而不是简单压缩报价。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="contact">
+        <div class="contact-grid">
+          <div>
+            <h2 id="contactTitle">和八戎影视聊聊你的片子</h2>
+            <p>无论是一部品牌短片，还是一部还在剧本阶段的影视出品计划，都可以先做一次免费的可行性沟通。八戎影视通常在一个工作日内回复，并给出初步的周期与预算判断。</p>
+            <ul class="contact-info">
+              <li>商务邮箱：bd@barongyingshi.com</li>
+              <li>合作电话：+86-21-5555-8800</li>
+              <li>制作基地：上海市杨浦区影视产业园区 C 栋 5 层</li>
+              <li>工作时间：周一至周五 10:00—19:00</li>
+            </ul>
+            <div class="contact-cta">
+              <button class="btn btn-primary" id="openInquiry">提交影视合作需求</button>
+              <button class="btn btn-ghost" id="openAuthor">查看主创团队</button>
+            </div>
+          </div>
+          <figure class="about-figure" style="margin:0">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="八戎影视会议室中团队围绕分镜稿讨论拍摄方案" loading="lazy" width="900" height="620">
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>八戎影视</h3>
+      <p style="font-size:.9rem">八戎影视专注影视制作、影视出品与视听内容创作，以稳定的制作体系与克制的叙事表达，为品牌与创作者提供从策划到成片的完整解决方案。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#about">关于八戎影视</a></li>
+        <li><a href="#services">影视制作服务</a></li>
+        <li><a href="#works">代表作品</a></li>
+        <li><a href="#process">创作流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系八戎影视</h3>
+      <ul>
+        <li>bd@barongyingshi.com</li>
+        <li>+86-21-5555-8800</li>
+        <li>上海市杨浦区影视产业园区 C 栋 5 层</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 八戎影视 版权所有</span>
+    <span>影视制作 · 影视出品 · 影视资讯</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="inquiryModal" role="dialog" aria-modal="true" aria-labelledby="inquiryTitle">
+  <div class="modal-box">
+    <h3 id="inquiryTitle">提交影视合作需求</h3>
+    <p>请先通过下方邮件或电话与八戎影视商务组联系，说明项目类型、预期片长与上线时间，我们会在一个工作日内回复初步判断。</p>
+    <p><strong>bd@barongyingshi.com</strong><br><strong>+86-21-5555-8800</strong></p>
+    <button class="modal-close" data-close>我知道了</button>
+  </div>
+</div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-box">
+    <h3 id="authorTitle">八戎影视主创团队</h3>
+    <p><strong>周胥 · 创始人 / 导演</strong><br>从事广告与短片拍摄十三年，擅长小场景内的调度与光线控制，主导多部八戎影视独立制片短片。</p>
+    <p><strong>林迟 · 制片主任</strong><br>负责剧组通告、场地协调与安全规范落地，管理过单日最高 60 人的多组同时拍摄项目。</p>
+    <p><strong>顾沅 · 后期总监</strong><br>主管剪辑、调色与声音制作，建立八戎影视的多平台交付规范与远程审片流程。</p>
+    <button class="modal-close" data-close>关闭</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ nav.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 作品筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var input = document.getElementById('workSearch');
+  var items = document.querySelectorAll('#workList .work');
+  var note = document.getElementById('filterNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = input.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(el){
+      var catOk = currentFilter === 'all' || el.dataset.cat === currentFilter;
+      var textOk = q === '' || el.dataset.text.toLowerCase().indexOf(q) !== -1;
+      var show = catOk && textOk;
+      el.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+    note.textContent = '当前显示 ' + visible + ' 部作品' + (currentFilter === 'all' ? '（全部类型）' : '（' + currentFilter + '）') + (q ? '，关键词“' + input.value.trim() + '”' : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var count = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.dataset.count = liked ? count + 1 : count;
+      n.textContent = btn.dataset.count;
+      showToast(liked ? '已为这部八戎影视作品点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到个人片单' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text, cb){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(cb).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta); cb();
+    }
+  }
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.dataset.title || '八戎影视作品';
+      copyText(location.href.split('#')[0] + ' 八戎影视作品《' + title + '》', function(){
+        showToast('已复制《' + title + '》的分享链接');
+        btn.textContent = '已复制';
+        setTimeout(function(){ btn.textContent = '复制链接'; }, 1800);
+      });
+    });
+  });
+
+  /* 资讯阅读 */
+  document.querySelectorAll('.news-more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast('正在展开《' + btn.dataset.news + '》全文摘要…');
+    });
+  });
+
+  /* 弹窗 */
+  var inquiryModal = document.getElementById('inquiryModal');
+  var authorModal = document.getElementById('authorModal');
+  function openModal(m){ m.classList.add('open'); }
+  function closeAll(){ inquiryModal.classList.remove('open'); authorModal.classList.remove('open'); }
+  document.getElementById('openInquiry').addEventListener('click', function(){ openModal(inquiryModal); });
+  document.getElementById('openAuthor').addEventListener('click', function(){ openModal(authorModal); });
+  document.querySelectorAll('[data-close]').forEach(function(b){ b.addEventListener('click', closeAll); });
+  [inquiryModal, authorModal].forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeAll(); });
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeAll(); });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
